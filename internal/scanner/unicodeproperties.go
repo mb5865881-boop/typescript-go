@@ -1,3 +1,4 @@
+Create a new repository
 package scanner
 
 import "github.com/microsoft/typescript-go/internal/collections"
